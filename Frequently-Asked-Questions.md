@@ -14,3 +14,10 @@ setting custom mount point path in the "mount point path" field.The volume shoul
 through the favorites list.
 
 Favorites list is access through Menu->Favorites.
+
+
+3.0 How do i start the application minimized?
+=======================================================
+
+Start the application with "-e" option. Run "cryfs_gui --help" command from the terminal to get a list of all
+supported options.
