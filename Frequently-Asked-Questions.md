@@ -1,13 +1,13 @@
-1.0 How do i change the default mount point prefix?
-===================================================
+## 1.0 How do i change the default mount point prefix?
+
 By default,cryfs-gui uses a mount point prefix of "~/.cryfs-gui.tmp".
 
 You can change it to something else by clicking "Menu->Set Mount Point Prefix option"
 and then set a folder you want to be used as a default mount point prefix.
 
 
-2.0 How do i set custom mount point path for my volume?
-=======================================================
+## 2.0 How do i set custom mount point path for my volume?
+
 
 Unique custom mount point path can be used through adding a volume to the favorite list and then
 setting custom mount point path in the "mount point path" field.The volume should then be accessed
@@ -16,14 +16,14 @@ through the favorites list.
 Favorites list is access through Menu->Favorites.
 
 
-3.0 How do i start the application minimized?
-=======================================================
+## 3.0 How do i start the application minimized?
+
 
 Start the application with "-e" option. Run "cryfs_gui --help" command from the terminal to get a list of all
 supported options.
 
-4.0 What does different key options means in the dialog for creating/unlocking volume?
-================================================================================
+## 4.0 What does different key options means in the dialog for creating/unlocking volume?
+
 1. Key. Means the password you enter will be used to create/unlock the volume.
 
 2. KeyFile. Means the contents of a specified file will be used as a password to create/unlock the volume.
