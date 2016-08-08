@@ -22,7 +22,7 @@ Favorites list is access through Menu->Favorites.
 Start the application with "-e" option. Run "cryfs_gui --help" command from the terminal to get a list of all
 supported options.
 
-4.0 What does different key options means in the dialog for unlocking a volume?
+4.0 What does different key options means in the dialog for creating/unlocking volume?
 ================================================================================
 1. Key. Means the password you enter will be used to create/unlock the volume.
 
