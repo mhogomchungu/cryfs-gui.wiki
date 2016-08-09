@@ -46,3 +46,8 @@ supported options.
 
 7. GNOME Wallet. Means the effective password will be retrieved from LXQt secure storage system through
    libsecret backend.
+
+## 5.0 what directories does cryfs-gui check for its backend executables?
+
+Backend executables are searched in the following directories with the first entry searched first and the last 
+entry searched last: "/usr/local/bin/","/usr/local/sbin/","/usr/bin/","/usr/sbin/","/bin/","/sbin/".
